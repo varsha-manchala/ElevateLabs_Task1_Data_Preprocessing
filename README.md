@@ -1,12 +1,13 @@
 # Data Cleaning and Preprocessing Using Python
 
-## Internship
-Elevate Labs – AI & ML Internship
+## Objective
+To clean and prepare raw data for Machine Learning.
 
-## Project Overview
-This project focuses on cleaning and preprocessing the Titanic dataset using Python. The objective is to prepare raw data for Machine Learning by handling missing values, encoding categorical variables, scaling numerical features, and detecting outliers.
+## Dataset
+Titanic Dataset  
+Source: https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
 
-## Tools and Libraries
+## Tools and Technologies
 - Python
 - Pandas
 - NumPy
@@ -16,21 +17,23 @@ This project focuses on cleaning and preprocessing the Titanic dataset using Pyt
 - Google Colab
 
 ## Tasks Performed
-1. Imported required Python libraries.
-2. Loaded the Titanic dataset.
-3. Explored the dataset using head(), info(), and describe().
-4. Identified and handled missing values.
-5. Encoded categorical columns.
-6. Applied StandardScaler for feature scaling.
-7. Visualized outliers using boxplots.
-8. Detected and removed outliers using the IQR method.
-9. Displayed the final cleaned dataset.
+1. Loaded and explored the Titanic dataset.
+2. Identified and handled missing values.
+3. Encoded categorical features.
+4. Detected outliers using the IQR method.
+5. Handled Fare outliers using capping.
+6. Standardized numerical features using StandardScaler.
+7. Saved the cleaned dataset as `cleaned_titanic.csv`.
 
 ## Final Result
-The final processed dataset contains 721 rows and 13 columns, with no missing values.
+- Original dataset: 891 rows and 12 columns.
+- Cleaned dataset: 891 rows and 13 columns.
+- Missing values: 0.
 
-## Project File
-- `data_preprocessing.ipynb` – Complete Python notebook containing the preprocessing steps and outputs.
+## Files Included
+- `data_preprocessing.ipynb` – Python code and outputs.
+- `cleaned_titanic.csv` – Cleaned dataset.
+- `README.md` – Project documentation.
 
 ## Conclusion
-This project helped me understand practical data cleaning and preprocessing techniques using Python and prepare a dataset for further Machine Learning applications.
+The Titanic dataset was successfully cleaned and preprocessed. Missing values were handled, categorical features were encoded, Fare outliers were capped using the IQR method, and numerical features were standardized. The dataset is now ready for further Machine Learning tasks.
